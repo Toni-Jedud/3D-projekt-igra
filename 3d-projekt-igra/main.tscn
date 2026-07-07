@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://csisngiwk2lj5"]
+
+[ext_resource type="Script" uid="uid://ctsbin88ji34m" path="res://ParkourCourse.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cyqryltujusb4" path="res://Player.tscn" id="2_0xm2m"]
+
+[node name="Main" type="Node3D" unique_id=354013106]
+script = ExtResource("1_ig7tw")
+
+[node name="Player" parent="." unique_id=2092106719 groups=["player"] instance=ExtResource("2_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)

@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cyqryltujusb4"]
+
+[ext_resource type="Script" uid="uid://c1ilpcr5nmqob" path="res://Player.gd" id="1_xhfnw"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kpjcp"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_xhfnw"]
+
+[node name="Player" type="CharacterBody3D" unique_id=2092106719]
+script = ExtResource("1_xhfnw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=704815282]
+shape = SubResource("CapsuleShape3D_kpjcp")
+
+[node name="Body" type="Node3D" parent="." unique_id=259899182]
+
+[node name="Mesh" type="MeshInstance3D" parent="Body" unique_id=810581523]
+mesh = SubResource("CapsuleMesh_xhfnw")
+
+[node name="Flashlight" type="SpotLight3D" parent="Body" unique_id=346922657]
+light_energy = 5.0
+shadow_enabled = true
+spot_range = 20.0
+spot_angle = 28.0
+
+[node name="SightPoint" type="Node3D" parent="." unique_id=1243546419]
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=2080115399]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1729375333]
+spring_length = 4.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=745374921]
+current = true
